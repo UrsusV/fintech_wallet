@@ -1,0 +1,4 @@
+com/fintech/port/outbound/WalletRepository.class
+com/fintech/domain/model/Wallet.class
+com/fintech/domain/exception/WalletNotFoundException.class
+com/fintech/application/service/TransferService.class

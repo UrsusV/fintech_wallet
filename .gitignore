@@ -1,0 +1,81 @@
+# Cursor IDE
+.cursorrules
+
+# Sensitive Information and Keys
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+*.truststore
+secrets/
+*.secret
+*.credentials
+.env
+.env.local
+.env.*.local
+application-local.properties
+application-local.yml
+application-secret.properties
+application-secret.yml
+**/secrets/**
+**/keys/**
+
+# API Keys and Tokens
+**/api-keys/**
+**/tokens/**
+*.token
+config/secrets.properties
+config/secrets.yml
+
+# Java
+*.class
+*.log
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Spring Boot
+application-*.properties
+!application.properties
+!application.yml
+application-*.yml
+!application-default.properties
+!application-default.yml
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
