@@ -79,3 +79,5 @@ logs/
 *.bak
 *.backup
 
+# .md files
+DAY1_COMPLETION.md
